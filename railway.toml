@@ -1,0 +1,6 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "freqtrade trade --config user_data/config.json"
+restartPolicyType = "always"
